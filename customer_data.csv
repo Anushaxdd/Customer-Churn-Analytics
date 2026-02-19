@@ -1,0 +1,7 @@
+CustomerID,MonthlyCharges,Tenure,ContractType,Churn
+1,500,12,Monthly,Yes
+2,800,24,Yearly,No
+3,600,8,Monthly,Yes
+4,1200,36,Yearly,No
+5,700,10,Monthly,Yes
+6,950,30,Yearly,No
